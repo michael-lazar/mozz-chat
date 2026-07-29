@@ -5,7 +5,7 @@ The code powering [gemini://chat.mozz.us](https://portal.mozz.us/gemini/chat.moz
 This app was written as an example of an async application for the
 [jetforce](https://github.com/michael-lazar/jetforce/blob/master/examples/chatroom.py) server
 framework. It was originally embedded in my mozz.us server, but has since been moved to this
-standalone public repo to make it easier to manage and deploy.
+standalone repo to make it easier to manage and deploy.
 
 ## Development
 
