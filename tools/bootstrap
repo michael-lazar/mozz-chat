@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+set -o errexit
+set -o pipefail
+set -o nounset
+
+uv sync
+
+echo "Bootstrap completed!"
+echo "To launch the server, run:"
+echo "tools/start"

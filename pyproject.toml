@@ -1,0 +1,56 @@
+[project]
+name = "mozz-chat"
+version = "1.0.0"
+description = "The code powering gemini://chat.mozz.us"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "jetforce>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/michael-lazar/mozz-chat"
+
+[dependency-groups]
+dev = [
+    "mypy",
+    "pre-commit",
+    "pytest",
+    "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.mypy]
+files = ["chatroom"]
+python_version = "3.13"
+check_untyped_defs = true
+ignore_missing_imports = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_unused_configs = true
+exclude = ".*tests/"
+
+[tool.pytest.ini_options]
+addopts = "-v"
+python_files = ["tests.py", "test_*.py"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+    "E", # pycodestyle
+    "F", # pyflakes
+    "I", # isort
+    "PT", # flake8-pytest-style
+    "C4", # flake8-comprehensions
+    "ISC", # flake8-implicit-str-concat
+    "TID", # flake8-tidy-imports
+    "UP", # pyupgrade
+]
+
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"
